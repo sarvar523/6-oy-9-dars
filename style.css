@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: #f8f8f8;
+  color: #333;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 15px 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.dot {
+  color: orange;
+}
+
+.nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #888;
+}
+
+.nav .active {
+  border-bottom: 2px solid orange;
+  color: #000;
+}
+
+.post-btn {
+  background: none;
+  border: 2px solid orange;
+  padding: 5px 15px;
+  border-radius: 10px;
+  color: orange;
+  cursor: pointer;
+}
+
+.search-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  background: #fff;
+}
+
+.search-container {
+  display: flex;
+  gap: 10px;
+}
+
+.search-container input {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.search-container button {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.history {
+  color: orange;
+  font-weight: bold;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+
+.card p {
+  color: gold;
+  font-weight: bold;
+}
+
+.card span {
+  font-size: 0.8rem;
+  color: gray;
+}
+
+
+.footer {
+  margin-top: 40px;
+  padding: 20px 30px;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+}
+.card{
+    justify-content: space-around;
+    gap: 30px;
+}
+.product-card { 
+  width: 1200;
+  flex-wrap: wrap;
+  display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr;
+justify-content: center;
+  gap: 30px;
+  align-items: center;
+}
